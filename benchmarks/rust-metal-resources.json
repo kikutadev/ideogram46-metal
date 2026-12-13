@@ -1,0 +1,103 @@
+{
+  "device": "M1 Max",
+  "source": "Metal compute pipeline introspection, no GPU dispatch",
+  "pipelines": [
+    {
+      "name": "gemm64",
+      "threadgroup_bytes": 10240,
+      "max_threads": 768,
+      "simd_width": 32
+    },
+    {
+      "name": "gemm128",
+      "threadgroup_bytes": 15360,
+      "max_threads": 448,
+      "simd_width": 32
+    },
+    {
+      "name": "dense64_8sg",
+      "threadgroup_bytes": 10240,
+      "max_threads": 1024,
+      "simd_width": 32
+    },
+    {
+      "name": "dense128_8sg",
+      "threadgroup_bytes": 15360,
+      "max_threads": 768,
+      "simd_width": 32
+    },
+    {
+      "name": "dense128x96_8sg",
+      "threadgroup_bytes": 17920,
+      "max_threads": 576,
+      "simd_width": 32
+    },
+    {
+      "name": "dense128x128_8sg",
+      "threadgroup_bytes": 20480,
+      "max_threads": 448,
+      "simd_width": 32
+    },
+    {
+      "name": "dense128x64_alt_8sg",
+      "threadgroup_bytes": 15360,
+      "max_threads": 832,
+      "simd_width": 32
+    },
+    {
+      "name": "dense128x64_k16_8sg",
+      "threadgroup_bytes": 9216,
+      "max_threads": 832,
+      "simd_width": 32
+    },
+    {
+      "name": "dense128x64_pad0_8sg",
+      "threadgroup_bytes": 12288,
+      "max_threads": 832,
+      "simd_width": 32
+    },
+    {
+      "name": "attention_local8",
+      "threadgroup_bytes": 24576,
+      "max_threads": 896,
+      "simd_width": 32
+    },
+    {
+      "name": "attention_row_stats",
+      "threadgroup_bytes": 256,
+      "max_threads": 1024,
+      "simd_width": 32
+    },
+    {
+      "name": "pv_tail16",
+      "threadgroup_bytes": 6144,
+      "max_threads": 832,
+      "simd_width": 32
+    },
+    {
+      "name": "pv_tail128",
+      "threadgroup_bytes": 9216,
+      "max_threads": 832,
+      "simd_width": 32
+    },
+    {
+      "name": "pv_probs128",
+      "threadgroup_bytes": 9216,
+      "max_threads": 832,
+      "simd_width": 32
+    },
+    {
+      "name": "up_lut128_8sg",
+      "threadgroup_bytes": 15360,
+      "max_threads": 832,
+      "simd_width": 32
+    },
+    {
+      "name": "up_lut64_8sg",
+      "threadgroup_bytes": 10240,
+      "max_threads": 1024,
+      "simd_width": 32
+    }
+  ],
+  "notes": "Max permitted threads is not measured occupancy or physical register count. Reproduce using cargo run --release --example metal_resources."
+}

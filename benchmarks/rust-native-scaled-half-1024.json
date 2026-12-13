@@ -1,0 +1,26 @@
+{
+  "label": "scaled_half",
+  "layers": 4,
+  "tokens": 4141,
+  "trials": [
+    {
+      "gpu_ms": 1869.6154183708131,
+      "read_ms": 143.75091700000002,
+      "wall_ms": 1916.605667
+    },
+    {
+      "gpu_ms": 1869.7150847874582,
+      "read_ms": 148.116292,
+      "wall_ms": 1920.2242090000002
+    },
+    {
+      "gpu_ms": 1869.8258311487734,
+      "read_ms": 153.98779199999998,
+      "wall_ms": 1920.5055
+    }
+  ],
+  "output_sha256": "5e333d6c5e5062d7244af6fb0d7506d766f4e63747277ae90926f994e6bf122e",
+  "reference_sha256": "eff439c4b717d509b34646e10a6cdf67121b1354e89304e86386829409f4cb72",
+  "exact": false,
+  "scale_each": 64
+}

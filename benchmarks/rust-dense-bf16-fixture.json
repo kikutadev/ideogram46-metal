@@ -1,0 +1,105 @@
+{
+  "revision": "6e1bf63308c35e7f24ca0ef551d31a57c2a1ed36",
+  "fixture": "BF16 decoded from pinned Q8 for 238 DiT projections only; other components and DiT linears remain Q8",
+  "reference_revision": "0c3fda15552f1982fbce85be07587392c4f08814",
+  "device": "M1 Max",
+  "width": 1024,
+  "height": 1024,
+  "steps": 12,
+  "seed": 42,
+  "projection_test": {
+    "layers": 4,
+    "valid_tokens": 4141,
+    "output_sha256": "eff439c4b717d509b34646e10a6cdf67121b1354e89304e86386829409f4cb72",
+    "exact": true,
+    "trials": [
+      {
+        "label": "8bit",
+        "layers": 4,
+        "tokens": 4141,
+        "trials": [
+          {
+            "gpu_ms": 1611.5553346462548,
+            "read_ms": 159.201667,
+            "wall_ms": 1667.571375
+          },
+          {
+            "gpu_ms": 1604.9339608289301,
+            "read_ms": 141.965499,
+            "wall_ms": 1659.9764590000002
+          },
+          {
+            "gpu_ms": 1604.5711301267147,
+            "read_ms": 149.029793,
+            "wall_ms": 1654.0586670000002
+          }
+        ]
+      },
+      {
+        "label": "dense-fixture",
+        "layers": 4,
+        "tokens": 4141,
+        "trials": [
+          {
+            "gpu_ms": 1678.8014569319785,
+            "read_ms": 279.314957,
+            "wall_ms": 1760.8394170000001
+          },
+          {
+            "gpu_ms": 1680.9370848350227,
+            "read_ms": 302.31654100000003,
+            "wall_ms": 1771.083375
+          },
+          {
+            "gpu_ms": 1676.775587722659,
+            "read_ms": 305.759707,
+            "wall_ms": 1766.8917920000001
+          }
+        ]
+      },
+      {
+        "label": "8bit",
+        "layers": 4,
+        "tokens": 4141,
+        "trials": [
+          {
+            "gpu_ms": 1604.4874992221594,
+            "read_ms": 159.574332,
+            "wall_ms": 1658.8690000000001
+          },
+          {
+            "gpu_ms": 1604.8625414259732,
+            "read_ms": 161.709083,
+            "wall_ms": 1661.441667
+          },
+          {
+            "gpu_ms": 1604.3827054090798,
+            "read_ms": 161.805499,
+            "wall_ms": 1660.561708
+          }
+        ]
+      }
+    ]
+  },
+  "generation_512": {
+    "steps": 2,
+    "seed": 42,
+    "prechange_q8": {
+      "seconds": 16.79,
+      "peak_physical_bytes": 1243481672
+    },
+    "current_q8": {
+      "seconds": 14.83,
+      "peak_physical_bytes": 1230063176
+    },
+    "dense_fixture": {
+      "seconds": 11.44,
+      "peak_physical_bytes": 1708804040
+    },
+    "exact_rgb": true,
+    "ssim_rgb": 1.0,
+    "max_abs": 0,
+    "rmse": 0
+  },
+  "notes": "A/B/A four-layer GPU medians are the meaningful compute comparison. End-to-end single-run times differ in cache and I/O conditions; do not claim acceleration. Original BF16 not tested."
+}

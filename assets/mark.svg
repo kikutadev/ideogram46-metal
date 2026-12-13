@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img">
+<title>Local inference — interleaved compute tiles</title>
+<defs>
+  <linearGradient id="tile" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#79e3d6"/><stop offset="1" stop-color="#26aab7"/></linearGradient>
+</defs>
+<!-- Original mark: two interleaved weight slots moving through the same compute plane. -->
+<rect x="4" y="4" width="120" height="120" rx="28" fill="#18243b"/>
+<path d="M22 44 64 20 106 44 64 68Z" fill="url(#tile)"/>
+<path d="M22 64 64 40 106 64 64 88Z" fill="#7e8af0" stroke="#18243b" stroke-width="4" stroke-linejoin="round"/>
+<path d="M22 84 64 60 106 84 64 108Z" fill="url(#tile)" stroke="#18243b" stroke-width="4" stroke-linejoin="round"/>
+<path d="M36 76 78 100M50 68 92 92M36 92 78 68M50 100 92 76" stroke="#18243b" stroke-opacity=".38" stroke-width="1.8"/>
+</svg>

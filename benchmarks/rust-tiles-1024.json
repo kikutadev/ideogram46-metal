@@ -1,0 +1,313 @@
+{
+  "width": 1024,
+  "height": 1024,
+  "tokens": 4141,
+  "seed": 42,
+  "scope": "4-layer DiT, identical real checkpoint activations, excludes text/sampler/VAE",
+  "runs": [
+    {
+      "device": "Apple M1 Max",
+      "gpu_ms": [
+        1610.5616288259625
+      ],
+      "implementation": "control",
+      "layers": 4,
+      "metal_allocated_bytes": 929660928,
+      "read_ms": [
+        141.356042
+      ],
+      "tokens": 4141,
+      "wall_ms": [
+        1711.332333
+      ],
+      "warmup": true,
+      "startup_s": 0.859176583122462,
+      "exact_fraction": 1.0
+    },
+    {
+      "device": "Apple M1 Max",
+      "gpu_ms": [
+        1608.8457480072975
+      ],
+      "implementation": "control",
+      "layers": 4,
+      "metal_allocated_bytes": 929660928,
+      "read_ms": [
+        157.394792
+      ],
+      "tokens": 4141,
+      "wall_ms": [
+        1705.616708
+      ],
+      "warmup": false,
+      "startup_s": 0.859176583122462,
+      "exact_fraction": 1.0
+    },
+    {
+      "device": "Apple M1 Max",
+      "gpu_ms": [
+        1610.8187935315073
+      ],
+      "implementation": "control",
+      "layers": 4,
+      "metal_allocated_bytes": 929660928,
+      "read_ms": [
+        155.787125
+      ],
+      "tokens": 4141,
+      "wall_ms": [
+        1712.641834
+      ],
+      "warmup": false,
+      "startup_s": 0.859176583122462,
+      "exact_fraction": 1.0
+    },
+    {
+      "device": "Apple M1 Max",
+      "gpu_ms": [
+        1608.2339594140649
+      ],
+      "implementation": "control",
+      "layers": 4,
+      "metal_allocated_bytes": 929660928,
+      "read_ms": [
+        159.32079099999999
+      ],
+      "tokens": 4141,
+      "wall_ms": [
+        1711.8442499999999
+      ],
+      "warmup": false,
+      "startup_s": 0.859176583122462,
+      "exact_fraction": 1.0
+    },
+    {
+      "device": "Apple M1 Max",
+      "gpu_ms": [
+        2271.600370761007
+      ],
+      "implementation": "128x128_8sg",
+      "layers": 4,
+      "metal_allocated_bytes": 929660928,
+      "read_ms": [
+        139.522501
+      ],
+      "tokens": 4141,
+      "wall_ms": [
+        2389.420875
+      ],
+      "warmup": true,
+      "startup_s": 0.19422720884904265,
+      "exact_fraction": 1.0
+    },
+    {
+      "device": "Apple M1 Max",
+      "gpu_ms": [
+        2267.5677528604865
+      ],
+      "implementation": "128x128_8sg",
+      "layers": 4,
+      "metal_allocated_bytes": 929660928,
+      "read_ms": [
+        156.91575
+      ],
+      "tokens": 4141,
+      "wall_ms": [
+        2369.172458
+      ],
+      "warmup": false,
+      "startup_s": 0.19422720884904265,
+      "exact_fraction": 1.0
+    },
+    {
+      "device": "Apple M1 Max",
+      "gpu_ms": [
+        2267.884335014969
+      ],
+      "implementation": "128x128_8sg",
+      "layers": 4,
+      "metal_allocated_bytes": 929660928,
+      "read_ms": [
+        154.615917
+      ],
+      "tokens": 4141,
+      "wall_ms": [
+        2336.0495
+      ],
+      "warmup": false,
+      "startup_s": 0.19422720884904265,
+      "exact_fraction": 1.0
+    },
+    {
+      "device": "Apple M1 Max",
+      "gpu_ms": [
+        2315.3026662766933
+      ],
+      "implementation": "128x128_8sg",
+      "layers": 4,
+      "metal_allocated_bytes": 929660928,
+      "read_ms": [
+        160.946916
+      ],
+      "tokens": 4141,
+      "wall_ms": [
+        3294.421375
+      ],
+      "warmup": false,
+      "startup_s": 0.19422720884904265,
+      "exact_fraction": 1.0
+    },
+    {
+      "device": "Apple M1 Max",
+      "gpu_ms": [
+        5050.638624932617
+      ],
+      "implementation": "128x128_4sg",
+      "layers": 4,
+      "metal_allocated_bytes": 929923072,
+      "read_ms": [
+        159.07995799999998
+      ],
+      "tokens": 4141,
+      "wall_ms": [
+        5201.574458
+      ],
+      "warmup": true,
+      "startup_s": 0.3345254580490291,
+      "exact_fraction": 1.0
+    },
+    {
+      "device": "Apple M1 Max",
+      "gpu_ms": [
+        5054.358624853194
+      ],
+      "implementation": "128x128_4sg",
+      "layers": 4,
+      "metal_allocated_bytes": 929923072,
+      "read_ms": [
+        157.361749
+      ],
+      "tokens": 4141,
+      "wall_ms": [
+        5156.679708000001
+      ],
+      "warmup": false,
+      "startup_s": 0.3345254580490291,
+      "exact_fraction": 1.0
+    },
+    {
+      "device": "Apple M1 Max",
+      "gpu_ms": [
+        5054.3344975449145
+      ],
+      "implementation": "128x128_4sg",
+      "layers": 4,
+      "metal_allocated_bytes": 929923072,
+      "read_ms": [
+        155.188999
+      ],
+      "tokens": 4141,
+      "wall_ms": [
+        5124.3063329999995
+      ],
+      "warmup": false,
+      "startup_s": 0.3345254580490291,
+      "exact_fraction": 1.0
+    },
+    {
+      "device": "Apple M1 Max",
+      "gpu_ms": [
+        5054.7360447235405
+      ],
+      "implementation": "128x128_4sg",
+      "layers": 4,
+      "metal_allocated_bytes": 929923072,
+      "read_ms": [
+        156.563916
+      ],
+      "tokens": 4141,
+      "wall_ms": [
+        5125.857542000001
+      ],
+      "warmup": false,
+      "startup_s": 0.3345254580490291,
+      "exact_fraction": 1.0
+    },
+    {
+      "device": "Apple M1 Max",
+      "gpu_ms": [
+        2050.65891193226
+      ],
+      "implementation": "128x64_k64",
+      "layers": 4,
+      "metal_allocated_bytes": 929660928,
+      "read_ms": [
+        138.174041
+      ],
+      "tokens": 4141,
+      "wall_ms": [
+        2128.947334
+      ],
+      "warmup": true,
+      "startup_s": 0.7320383340120316,
+      "exact_fraction": 1.0
+    },
+    {
+      "device": "Apple M1 Max",
+      "gpu_ms": [
+        2047.807869501412
+      ],
+      "implementation": "128x64_k64",
+      "layers": 4,
+      "metal_allocated_bytes": 929660928,
+      "read_ms": [
+        157.10075
+      ],
+      "tokens": 4141,
+      "wall_ms": [
+        2115.023167
+      ],
+      "warmup": false,
+      "startup_s": 0.7320383340120316,
+      "exact_fraction": 1.0
+    },
+    {
+      "device": "Apple M1 Max",
+      "gpu_ms": [
+        2048.748876899481
+      ],
+      "implementation": "128x64_k64",
+      "layers": 4,
+      "metal_allocated_bytes": 929660928,
+      "read_ms": [
+        156.970832
+      ],
+      "tokens": 4141,
+      "wall_ms": [
+        2117.579291
+      ],
+      "warmup": false,
+      "startup_s": 0.7320383340120316,
+      "exact_fraction": 1.0
+    },
+    {
+      "device": "Apple M1 Max",
+      "gpu_ms": [
+        2047.8447480127215
+      ],
+      "implementation": "128x64_k64",
+      "layers": 4,
+      "metal_allocated_bytes": 929660928,
+      "read_ms": [
+        157.185334
+      ],
+      "tokens": 4141,
+      "wall_ms": [
+        2119.4565000000002
+      ],
+      "warmup": false,
+      "startup_s": 0.7320383340120316,
+      "exact_fraction": 1.0
+    }
+  ]
+}

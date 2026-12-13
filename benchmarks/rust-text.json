@@ -1,0 +1,12 @@
+{
+  "shape": [
+    1,
+    45,
+    53248
+  ],
+  "reference_s": 3.8909824159927666,
+  "rust_s": 4.6657540416345,
+  "exact_fraction": 1.0,
+  "max_abs": 0.0,
+  "relative_l2": 0.0
+}

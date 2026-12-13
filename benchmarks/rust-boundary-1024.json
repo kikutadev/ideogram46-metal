@@ -1,0 +1,56 @@
+{
+  "hidden": {
+    "exact_fraction": 1.0,
+    "length": 19081728,
+    "max_abs_finite": 0.0,
+    "relative_l2_finite": 0.0
+  },
+  "co": {
+    "exact_fraction": 1.0,
+    "length": 1060096,
+    "max_abs_finite": 0.0,
+    "relative_l2_finite": 0.0
+  },
+  "latent": {
+    "exact_fraction": 0.9542465209960938,
+    "length": 524288,
+    "max_abs_finite": 4.76837158203125e-07,
+    "relative_l2_finite": 2.3410648776695014e-08
+  },
+  "h": {
+    "exact_fraction": 1.0,
+    "length": 19081728,
+    "max_abs_finite": 0.0,
+    "relative_l2_finite": 0.0
+  },
+  "table": {
+    "exact_fraction": 1.0,
+    "length": 65536,
+    "max_abs_finite": 0.0,
+    "relative_l2_finite": 0.0
+  },
+  "si": {
+    "exact_fraction": 1.0,
+    "length": 1060096,
+    "max_abs_finite": 0.0,
+    "relative_l2_finite": 0.0
+  },
+  "adaln": {
+    "exact_fraction": 1.0,
+    "length": 512,
+    "max_abs_finite": 0.0,
+    "relative_l2_finite": 0.0
+  },
+  "mod": {
+    "exact_fraction": 1.0,
+    "length": 18432,
+    "max_abs_finite": 0.0,
+    "relative_l2_finite": 0.0
+  },
+  "noise": {
+    "exact_fraction": 0.9319534301757812,
+    "length": 524288,
+    "max_abs_finite": 4.76837158203125e-07,
+    "relative_l2_finite": 3.360448605615314e-08
+  }
+}

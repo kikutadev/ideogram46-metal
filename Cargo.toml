@@ -1,0 +1,24 @@
+[package]
+name = "ideogram46"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "Apache-2.0"
+description = "Memory-efficient native Rust and Metal inference for Ideogram 4.6 on Apple Silicon"
+
+[dependencies]
+metal = "0.32"
+objc = "0.2"
+serde_json = "1"
+tokenizers = { version = "=0.22.2", default-features = false, features = ["onig"] }
+libm = "0.2"
+mlx-rs = { version = "=0.34.0", features = ["metal-jit"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(feature, values("cargo-clippy"))'] }

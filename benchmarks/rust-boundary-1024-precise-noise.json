@@ -1,0 +1,56 @@
+{
+  "hidden": {
+    "exact_fraction": 1.0,
+    "length": 19081728,
+    "max_abs_finite": 0.0,
+    "relative_l2_finite": 0.0
+  },
+  "co": {
+    "exact_fraction": 1.0,
+    "length": 1060096,
+    "max_abs_finite": 0.0,
+    "relative_l2_finite": 0.0
+  },
+  "latent": {
+    "exact_fraction": 1.0,
+    "length": 524288,
+    "max_abs_finite": 0.0,
+    "relative_l2_finite": 0.0
+  },
+  "h": {
+    "exact_fraction": 1.0,
+    "length": 19081728,
+    "max_abs_finite": 0.0,
+    "relative_l2_finite": 0.0
+  },
+  "table": {
+    "exact_fraction": 1.0,
+    "length": 65536,
+    "max_abs_finite": 0.0,
+    "relative_l2_finite": 0.0
+  },
+  "si": {
+    "exact_fraction": 1.0,
+    "length": 1060096,
+    "max_abs_finite": 0.0,
+    "relative_l2_finite": 0.0
+  },
+  "adaln": {
+    "exact_fraction": 1.0,
+    "length": 512,
+    "max_abs_finite": 0.0,
+    "relative_l2_finite": 0.0
+  },
+  "mod": {
+    "exact_fraction": 1.0,
+    "length": 18432,
+    "max_abs_finite": 0.0,
+    "relative_l2_finite": 0.0
+  },
+  "noise": {
+    "exact_fraction": 1.0,
+    "length": 524288,
+    "max_abs_finite": 0.0,
+    "relative_l2_finite": 0.0
+  }
+}

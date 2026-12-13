@@ -1,0 +1,252 @@
+{
+  "scope": "Python text/sampler/VAE, compare Swift vs Rust DiT only",
+  "seed": 42,
+  "size": 512,
+  "steps": 2,
+  "runs": [
+    {
+      "mode": "hybrid-metal",
+      "stream_text": true,
+      "packed_mlx": false,
+      "mapped_mlx": false,
+      "prefetch_mlx": false,
+      "staged_mlx": false,
+      "stage_prefetch_mlx": false,
+      "split_metal_commands": true,
+      "split_metal_prefetch": true,
+      "reference_rounding": true,
+      "vae_rows": 16,
+      "vae_stats_rows": true,
+      "vae_release_rows": true,
+      "vae_donate_rows": false,
+      "vae_decoder_only": true,
+      "vae_chunked_tail": true,
+      "vae_early_shortcut": true,
+      "vae_earlier_tail": true,
+      "metal_reference_sigmoid": true,
+      "metal_reference_norm_softmax": true,
+      "metal_packed_projections": true,
+      "fine_metal_split": true,
+      "metal_projection_rows": 1024,
+      "metal_command_window": 2,
+      "metal_profile_phases": false,
+      "metal_wide_projection": true,
+      "metal_pv_tail_first": true,
+      "metal_jit_norm": true,
+      "metal_silu_lut": true,
+      "cross_layer_prefetch_mlx": false,
+      "ffn_rows": 512,
+      "attention_rows": 512,
+      "attention_heads": 18,
+      "width": 512,
+      "height": 512,
+      "steps": 2,
+      "seed": 42,
+      "load_s": 4.2913630828261375,
+      "decode_s": 1.4367631659843028,
+      "total_s": 13.841822457965463,
+      "mlx_peak_bytes": 631380140,
+      "mlx_phase_peak_bytes": {
+        "text": 231000418,
+        "boundary": 424648993,
+        "denoise": 173223709,
+        "decode": 631380140
+      },
+      "native_steps": [
+        {
+          "attention_gemm": "gemm64",
+          "command_window": 2,
+          "device": "Apple M1 Max",
+          "direct_checkpoint": true,
+          "ffn_rows": 512,
+          "fine_split": true,
+          "gpu_ms": [
+            3263.847633264959
+          ],
+          "gpu_phase_ms_last_run": {},
+          "jit_norm": true,
+          "layer_start": 0,
+          "layers": 34,
+          "load_ms": 1.628084,
+          "mapped_weights": false,
+          "metal_allocated_bytes": 658735104,
+          "packed_projections": true,
+          "padded_tokens": 1088,
+          "projection_gemm": "packed128x64_4sg",
+          "projection_rows": 1024,
+          "pv_tail_first": true,
+          "read_ms": [
+            2010.5051680000001
+          ],
+          "reference_norm": true,
+          "reference_sigmoid": true,
+          "reference_softmax": true,
+          "reuse_scratch": true,
+          "rounded_sigmoid": false,
+          "silu_lut": true,
+          "split_commands": true,
+          "split_prefetch": true,
+          "tokens": 1069,
+          "trace_layers": false,
+          "wall_ms": [
+            3394.51975
+          ],
+          "weight_slots": 2,
+          "step": 1,
+          "conditioning_s": 0.17905629193410277,
+          "total_s": 4.6234908336773515
+        },
+        {
+          "attention_gemm": "gemm64",
+          "command_window": 2,
+          "device": "Apple M1 Max",
+          "direct_checkpoint": true,
+          "ffn_rows": 512,
+          "fine_split": true,
+          "gpu_ms": [
+            3264.0115413814783
+          ],
+          "gpu_phase_ms_last_run": {},
+          "jit_norm": true,
+          "layer_start": 0,
+          "layers": 34,
+          "load_ms": 1.628084,
+          "mapped_weights": false,
+          "metal_allocated_bytes": 658735104,
+          "packed_projections": true,
+          "padded_tokens": 1088,
+          "projection_gemm": "packed128x64_4sg",
+          "projection_rows": 1024,
+          "pv_tail_first": true,
+          "read_ms": [
+            1475.4610839999996
+          ],
+          "reference_norm": true,
+          "reference_sigmoid": true,
+          "reference_softmax": true,
+          "reuse_scratch": true,
+          "rounded_sigmoid": false,
+          "silu_lut": true,
+          "split_commands": true,
+          "split_prefetch": true,
+          "tokens": 1069,
+          "trace_layers": false,
+          "wall_ms": [
+            3371.455166
+          ],
+          "weight_slots": 2,
+          "step": 2,
+          "conditioning_s": 0.07525470899417996,
+          "total_s": 3.472906250040978
+        }
+      ],
+      "fixture": "original fixed comparison checkpoint",
+      "implementation": "swift",
+      "wall_s": 15.433172708842903
+    },
+    {
+      "mode": "hybrid-metal",
+      "stream_text": true,
+      "packed_mlx": false,
+      "mapped_mlx": false,
+      "prefetch_mlx": false,
+      "staged_mlx": false,
+      "stage_prefetch_mlx": false,
+      "split_metal_commands": true,
+      "split_metal_prefetch": true,
+      "reference_rounding": true,
+      "vae_rows": 16,
+      "vae_stats_rows": true,
+      "vae_release_rows": true,
+      "vae_donate_rows": false,
+      "vae_decoder_only": true,
+      "vae_chunked_tail": true,
+      "vae_early_shortcut": true,
+      "vae_earlier_tail": true,
+      "metal_reference_sigmoid": true,
+      "metal_reference_norm_softmax": true,
+      "metal_packed_projections": true,
+      "fine_metal_split": true,
+      "metal_projection_rows": 1024,
+      "metal_command_window": 2,
+      "metal_profile_phases": false,
+      "metal_wide_projection": true,
+      "metal_pv_tail_first": true,
+      "metal_jit_norm": true,
+      "metal_silu_lut": true,
+      "cross_layer_prefetch_mlx": false,
+      "ffn_rows": 512,
+      "attention_rows": 512,
+      "attention_heads": 18,
+      "width": 512,
+      "height": 512,
+      "steps": 2,
+      "seed": 42,
+      "load_s": 3.3302377089858055,
+      "decode_s": 1.4046627078205347,
+      "total_s": 11.800784416962415,
+      "mlx_peak_bytes": 606214316,
+      "mlx_phase_peak_bytes": {
+        "text": 231000418,
+        "boundary": 424648993,
+        "denoise": 173223709,
+        "decode": 606214316
+      },
+      "native_steps": [
+        {
+          "device": "Apple M1 Max",
+          "gpu_ms": [
+            3265.8820073120296
+          ],
+          "implementation": "rust",
+          "layers": 34,
+          "metal_allocated_bytes": 658735104,
+          "read_ms": [
+            1379.0861240000002
+          ],
+          "tokens": 1069,
+          "wall_ms": [
+            3371.582875
+          ],
+          "step": 1,
+          "conditioning_s": 0.08051820797845721,
+          "total_s": 3.542925375048071
+        },
+        {
+          "device": "Apple M1 Max",
+          "gpu_ms": [
+            3272.363836877048
+          ],
+          "implementation": "rust",
+          "layers": 34,
+          "metal_allocated_bytes": 658735104,
+          "read_ms": [
+            1386.288705
+          ],
+          "tokens": 1069,
+          "wall_ms": [
+            3378.5277499999997
+          ],
+          "step": 2,
+          "conditioning_s": 0.08542654197663069,
+          "total_s": 3.4871022920124233
+        }
+      ],
+      "fixture": "original fixed comparison checkpoint",
+      "implementation": "rust",
+      "wall_s": 12.887315208092332
+    }
+  ],
+  "quality": {
+    "width": 512,
+    "height": 512,
+    "rmse": 0.0,
+    "psnr_db": null,
+    "ssim_rgb": 1.0,
+    "exact_channel_fraction": 1.0,
+    "exact_pixel_fraction": 1.0,
+    "max_abs": 0.0,
+    "sha256": "d99c99a86c41dc91bdb6edc2e94415cd73e45b8ef543f600c29804ea33320dad"
+  },
+  "png_bytes_equal": true
+}

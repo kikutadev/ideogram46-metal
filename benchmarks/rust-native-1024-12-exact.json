@@ -1,0 +1,31 @@
+{
+  "exact_channel_fraction": 1.0,
+  "exact_pixel_fraction": 1.0,
+  "height": 1024,
+  "max_abs": 0,
+  "psnr_db": null,
+  "rmse": 0.0,
+  "ssim_rgb": 1.0,
+  "width": 1024,
+  "wall_s": 185.6,
+  "peak_physical_bytes": 1863190232,
+  "step_s": [
+    15.668,
+    14.805,
+    13.825,
+    14.011,
+    13.918,
+    13.83,
+    13.83,
+    13.835,
+    13.829,
+    13.818,
+    13.835,
+    13.835
+  ],
+  "steps": 12,
+  "seed": 42,
+  "implementation": "ef585ba",
+  "device": "Apple M1 Max",
+  "reference_rgb_sha256": "0f37adb6a738c5dbaa44522e6da6d57cfcd0dc36f0a052aaa288aaed51241a12"
+}

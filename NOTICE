@@ -1,0 +1,23 @@
+Ideogram46 Metal — independent Rust/Metal inference implementation.
+
+This project contains adaptations and ports of the following inference code:
+* Ideogram 4.6 reference implementation, Apache License 2.0:
+  https://github.com/ideogram-oss/ideogram4.6/tree/8d4685de27e2ba222dee8c757842c923f4cbb67d
+  Copyright of the respective upstream authors.
+* mflux, MIT License, Copyright (c) 2026 Filip Strand:
+  https://github.com/felix-ab/mflux/tree/9bd12ded5edc438676453c09a48f152ed20a82b1
+  See licenses/mflux-MIT.txt.
+* MLX v0.32.2, MIT License, Copyright © 2023 Apple Inc.:
+  https://github.com/ml-explore/mlx/tree/v0.32.2
+  Adapted inverse-error-function implementation in kernels/noise.metal;
+  the original MIT notice is preserved there.
+
+The Rust ports, checkpoint readers, Metal kernels and integration differ
+from their upstream implementations. Upstream license notices remain
+applicable to the respective portions. Third-party dependencies retain
+their own licenses.
+
+No model weights are distributed here. Ideogram 4.6 model access and use
+are governed by the separate Ideogram Non-Commercial Model Agreement:
+https://huggingface.co/ideogram-ai/Ideogram-4.6-dev
+This is an unofficial project, not affiliated with or endorsed by Ideogram.

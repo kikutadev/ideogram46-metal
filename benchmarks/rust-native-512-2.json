@@ -1,0 +1,31 @@
+{
+  "size": 512,
+  "steps": 2,
+  "seed": 42,
+  "reference_denoise_s": 13.137379500083625,
+  "reference_decode_s": 3.83465704228729,
+  "rust_decode_s": 4.178179041016847,
+  "rust_total_s": 12.911773291416466,
+  "same_latent_decode": {
+    "width": 512,
+    "height": 512,
+    "rmse": 0.0,
+    "psnr_db": null,
+    "ssim_rgb": 1.0,
+    "exact_channel_fraction": 1.0,
+    "exact_pixel_fraction": 1.0,
+    "max_abs": 0.0,
+    "sha256": "373965c00e65c789833b691fcc8189938b42cfe590968a10ec064b1c3699069c"
+  },
+  "native_end_to_end": {
+    "width": 512,
+    "height": 512,
+    "rmse": 0.46518419124805754,
+    "psnr_db": 54.77830466254632,
+    "ssim_rgb": 0.9995889189422945,
+    "exact_channel_fraction": 0.8028004964192709,
+    "exact_pixel_fraction": 0.5416908264160156,
+    "max_abs": 8.0,
+    "sha256": "1e7a54e316fc72f5935ed8db8f4c4015af71993da97ce07af2213bb95812cf21"
+  }
+}

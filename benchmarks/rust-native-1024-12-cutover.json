@@ -1,0 +1,90 @@
+{
+  "implementation": "ddeef1a",
+  "device": "Apple M1 Max",
+  "width": 1024,
+  "height": 1024,
+  "steps": 12,
+  "seed": 42,
+  "wall_s": 176.89,
+  "peak_physical_bytes": 1928578944,
+  "peak_rss_bytes": 1421754368,
+  "reference_rgb_sha256": "0f37adb6a738c5dbaa44522e6da6d57cfcd0dc36f0a052aaa288aaed51241a12",
+  "output_rgb_sha256": "0f37adb6a738c5dbaa44522e6da6d57cfcd0dc36f0a052aaa288aaed51241a12",
+  "exact_pixel_fraction": 1.0,
+  "max_abs": 0,
+  "ssim_rgb": 1.0,
+  "step_timings": [
+    {
+      "step": 1,
+      "wall_s": 14.198,
+      "gpu_s": 13.7,
+      "weight_reads_s": 1.707
+    },
+    {
+      "step": 2,
+      "wall_s": 13.833,
+      "gpu_s": 13.639,
+      "weight_reads_s": 1.332
+    },
+    {
+      "step": 3,
+      "wall_s": 13.826,
+      "gpu_s": 13.633,
+      "weight_reads_s": 1.36
+    },
+    {
+      "step": 4,
+      "wall_s": 13.832,
+      "gpu_s": 13.636,
+      "weight_reads_s": 1.341
+    },
+    {
+      "step": 5,
+      "wall_s": 13.834,
+      "gpu_s": 13.636,
+      "weight_reads_s": 1.327
+    },
+    {
+      "step": 6,
+      "wall_s": 13.969,
+      "gpu_s": 13.773,
+      "weight_reads_s": 1.315
+    },
+    {
+      "step": 7,
+      "wall_s": 13.841,
+      "gpu_s": 13.647,
+      "weight_reads_s": 1.182
+    },
+    {
+      "step": 8,
+      "wall_s": 13.83,
+      "gpu_s": 13.639,
+      "weight_reads_s": 1.34
+    },
+    {
+      "step": 9,
+      "wall_s": 13.838,
+      "gpu_s": 13.642,
+      "weight_reads_s": 1.355
+    },
+    {
+      "step": 10,
+      "wall_s": 13.836,
+      "gpu_s": 13.641,
+      "weight_reads_s": 1.344
+    },
+    {
+      "step": 11,
+      "wall_s": 13.834,
+      "gpu_s": 13.639,
+      "weight_reads_s": 1.358
+    },
+    {
+      "step": 12,
+      "wall_s": 13.836,
+      "gpu_s": 13.64,
+      "weight_reads_s": 1.352
+    }
+  ]
+}

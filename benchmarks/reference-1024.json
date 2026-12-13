@@ -1,0 +1,11 @@
+{
+  "checkpoint_revision": "0c3fda15552f1982fbce85be07587392c4f08814",
+  "width": 1024,
+  "height": 1024,
+  "steps": 12,
+  "seed": 42,
+  "prompt": "A beautiful adult anime woman with long silver-blue hair, intricate blue and white fantasy costume, delicate expressive face, luminous moonlit garden, exquisite hand-painted anime illustration, elegant composition",
+  "reference_png_sha256": "f0645206eb63914724dbd06bc95bf4559aa8bbde70cdd0052b5bf28e744d8601",
+  "reference_rgb_sha256": "0f37adb6a738c5dbaa44522e6da6d57cfcd0dc36f0a052aaa288aaed51241a12",
+  "reference_scope": "optimized MLX/Swift-Metal reference (not original BF16)"
+}

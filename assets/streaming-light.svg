@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="240" viewBox="0 0 760 240" role="img"><title>CPU reads the next layer while GPU computes the current layer, alternating two slots</title>
+<text x="18" y="24" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#17233c" font-weight="700" text-anchor="start">Two weight slots, reused across 34 DiT layers</text>
+<text x="18" y="48" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#53647b" font-weight="400" text-anchor="start">Illustrative schedule · not to time scale</text>
+<text x="251" y="79" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#53647b" font-weight="400" text-anchor="middle">Layer n</text>
+<path d="M166 89L166 196" stroke="#d9e2ec" fill="none"/>
+<text x="431" y="79" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#53647b" font-weight="400" text-anchor="middle">Layer n + 1</text>
+<path d="M346 89L346 196" stroke="#d9e2ec" fill="none"/>
+<text x="611" y="79" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#53647b" font-weight="400" text-anchor="middle">Layer n + 2</text>
+<path d="M526 89L526 196" stroke="#d9e2ec" fill="none"/>
+<text x="18" y="117" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#17233c" font-weight="700" text-anchor="start">CPU · prefetch</text>
+<text x="18" y="165" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#17233c" font-weight="700" text-anchor="start">GPU · compute</text>
+<rect x="171" y="97" width="168.00" height="30" rx="4" fill="#5865c4"/>
+<text x="255" y="117" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">Slot B</text>
+<rect x="171" y="145" width="168.00" height="30" rx="4" fill="#007d83"/>
+<text x="255" y="165" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">Slot A</text>
+<rect x="351" y="97" width="168.00" height="30" rx="4" fill="#007d83"/>
+<text x="435" y="117" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">Slot A</text>
+<rect x="351" y="145" width="168.00" height="30" rx="4" fill="#5865c4"/>
+<text x="435" y="165" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">Slot B</text>
+<rect x="531" y="97" width="168.00" height="30" rx="4" fill="#5865c4"/>
+<text x="615" y="117" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">Slot B</text>
+<rect x="531" y="145" width="168.00" height="30" rx="4" fill="#007d83"/>
+<text x="615" y="165" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">Slot A</text>
+<rect x="18" y="210" width="12.00" height="12" rx="3" fill="#007d83"/>
+<text x="37" y="221" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#53647b" font-weight="400" text-anchor="start">Slot A</text>
+<rect x="112" y="210" width="12.00" height="12" rx="3" fill="#5865c4"/>
+<text x="131" y="221" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#53647b" font-weight="400" text-anchor="start">Slot B</text>
+<text x="736" y="221" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#53647b" font-weight="400" text-anchor="end">Swap after GPU completion</text>
+</svg>

@@ -1,0 +1,38 @@
+{
+  "hidden": {
+    "exact_fraction": 1.0,
+    "length": 4925952
+  },
+  "co": {
+    "exact_fraction": 1.0,
+    "length": 273664
+  },
+  "latent": {
+    "exact_fraction": 0.9416427612304688,
+    "length": 131072
+  },
+  "h": {
+    "exact_fraction": 1.0,
+    "length": 4925952
+  },
+  "table": {
+    "exact_fraction": 1.0,
+    "length": 65536
+  },
+  "si": {
+    "exact_fraction": 1.0,
+    "length": 273664
+  },
+  "adaln": {
+    "exact_fraction": 1.0,
+    "length": 512
+  },
+  "mod": {
+    "exact_fraction": 1.0,
+    "length": 18432
+  },
+  "noise": {
+    "exact_fraction": 0.9327392578125,
+    "length": 131072
+  }
+}

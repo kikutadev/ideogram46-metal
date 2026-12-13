@@ -1,0 +1,111 @@
+{
+  "revision": "2ba5faf",
+  "official_revision": "3293483fef40536b15b2edbb9696ecb870432493",
+  "device": "M1 Max",
+  "text": {
+    "eager_seconds": [
+      8.87,
+      4.27
+    ],
+    "lazy_seconds": 1.57,
+    "eager_peak_bytes": [
+      879658376,
+      898074040
+    ],
+    "lazy_peak_bytes": 518341832,
+    "exact": true,
+    "sha256": "362319a82b204bf81d2880a4191c13a3328b91b6ab07b02c9c34c29ed3b40d55"
+  },
+  "dit": {
+    "inputs": "canonical Q8 trace, official BF16 projections",
+    "trials": [
+      {
+        "label": "control",
+        "layers": 4,
+        "tokens": 4141,
+        "trials": [
+          {
+            "gpu_ms": 1984.3887449242175,
+            "read_ms": 324.497834,
+            "wall_ms": 2089.5469169999997
+          },
+          {
+            "gpu_ms": 1973.7594528123736,
+            "read_ms": 321.99512500000003,
+            "wall_ms": 2076.993583
+          },
+          {
+            "gpu_ms": 1965.8825020305812,
+            "read_ms": 302.69041599999997,
+            "wall_ms": 2070.050708
+          }
+        ]
+      },
+      {
+        "label": "8sg128",
+        "layers": 4,
+        "tokens": 4141,
+        "trials": [
+          {
+            "gpu_ms": 1791.7530885897577,
+            "read_ms": 325.682334,
+            "wall_ms": 1890.7514999999999
+          },
+          {
+            "gpu_ms": 1781.6967908293009,
+            "read_ms": 322.461959,
+            "wall_ms": 1872.7092920000002
+          },
+          {
+            "gpu_ms": 1786.3618335686624,
+            "read_ms": 283.867626,
+            "wall_ms": 1876.543916
+          }
+        ]
+      },
+      {
+        "label": "control-end",
+        "layers": 4,
+        "tokens": 4141,
+        "trials": [
+          {
+            "gpu_ms": 1989.8165385238826,
+            "read_ms": 291.730501,
+            "wall_ms": 2089.39875
+          },
+          {
+            "gpu_ms": 2085.8807149343193,
+            "read_ms": 281.820793,
+            "wall_ms": 2193.373584
+          },
+          {
+            "gpu_ms": 2028.103292454034,
+            "read_ms": 306.31487400000003,
+            "wall_ms": 2144.330166
+          }
+        ]
+      }
+    ],
+    "exact": true,
+    "sha256": "78dff8d149e32b18e0ca0443a25d62b720b3d5fcb04fcb82bd027a95366f52b5"
+  },
+  "generation": {
+    "width": 512,
+    "height": 512,
+    "steps": 2,
+    "seed": 42,
+    "control": {
+      "seconds": 25.65,
+      "gpu_seconds": 9.129,
+      "peak_bytes": 1934395504
+    },
+    "candidate": {
+      "seconds": 15.75,
+      "gpu_seconds": 8.451,
+      "peak_bytes": 1929332872
+    },
+    "exact_rgb": true,
+    "ssim": 1.0
+  },
+  "notes": "Single-run wall times include disk-cache effects. A/B/A DiT medians isolate kernel effect; text latency is not a controlled cold-cache speedup."
+}

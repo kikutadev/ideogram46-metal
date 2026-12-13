@@ -1,0 +1,41 @@
+{
+  "reference": "research/python/output/metal-exact1024.png",
+  "results": [
+    {
+      "image": "benchmarks/.work/native1024-precise.png",
+      "width": 1024,
+      "height": 1024,
+      "rmse": 1.0295346568719874,
+      "psnr_db": 47.877984194553356,
+      "ssim_rgb": 0.9983641412082043,
+      "exact_channel_fraction": 0.6732889811197916,
+      "exact_pixel_fraction": 0.42288970947265625,
+      "max_abs": 65.0,
+      "sha256": "602db224051522163a32b1c71a34d6284d911e111c5d322ceabe79161848a957"
+    }
+  ],
+  "implementation": "precise-noise",
+  "width": 1024,
+  "height": 1024,
+  "steps": 12,
+  "seed": 42,
+  "device": "Apple M1 Max",
+  "wall_s": 175.83,
+  "peak_physical_bytes": 1862731456,
+  "max_rss_bytes": 1415708672,
+  "step_s": [
+    14.537,
+    13.838,
+    13.836,
+    13.833,
+    13.832,
+    13.954,
+    13.841,
+    13.827,
+    13.857,
+    13.85,
+    13.842,
+    13.886
+  ],
+  "reference_sha256": "f0645206eb63914724dbd06bc95bf4559aa8bbde70cdd0052b5bf28e744d8601"
+}

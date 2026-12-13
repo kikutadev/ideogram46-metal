@@ -1,0 +1,320 @@
+{
+  "checkpoint": "ideogram-ai/Ideogram-4.6-dev",
+  "official_revision": "3293483fef40536b15b2edbb9696ecb870432493",
+  "device": "M1 Max",
+  "full": {
+    "revision": "2ba5faf",
+    "width": 1024,
+    "height": 1024,
+    "steps": 12,
+    "seed": 42,
+    "exact_rgb": true,
+    "ssim": 1.0,
+    "runs": [
+      {
+        "wall_s": 189.98,
+        "rss_bytes": 1933000704,
+        "peak_bytes": 2562558208,
+        "label": "control",
+        "steps": [
+          {
+            "step": 1,
+            "steps": 12,
+            "wall_s": 15.937,
+            "gpu_s": 14.267,
+            "read_s": 4.99
+          },
+          {
+            "step": 2,
+            "steps": 12,
+            "wall_s": 14.502,
+            "gpu_s": 14.268,
+            "read_s": 2.651
+          },
+          {
+            "step": 3,
+            "steps": 12,
+            "wall_s": 14.495,
+            "gpu_s": 14.264,
+            "read_s": 2.655
+          },
+          {
+            "step": 4,
+            "steps": 12,
+            "wall_s": 14.502,
+            "gpu_s": 14.266,
+            "read_s": 2.646
+          },
+          {
+            "step": 5,
+            "steps": 12,
+            "wall_s": 14.502,
+            "gpu_s": 14.264,
+            "read_s": 2.646
+          },
+          {
+            "step": 6,
+            "steps": 12,
+            "wall_s": 14.501,
+            "gpu_s": 14.267,
+            "read_s": 2.585
+          },
+          {
+            "step": 7,
+            "steps": 12,
+            "wall_s": 14.508,
+            "gpu_s": 14.272,
+            "read_s": 2.645
+          },
+          {
+            "step": 8,
+            "steps": 12,
+            "wall_s": 14.509,
+            "gpu_s": 14.273,
+            "read_s": 2.652
+          },
+          {
+            "step": 9,
+            "steps": 12,
+            "wall_s": 14.508,
+            "gpu_s": 14.272,
+            "read_s": 2.671
+          },
+          {
+            "step": 10,
+            "steps": 12,
+            "wall_s": 14.5,
+            "gpu_s": 14.268,
+            "read_s": 2.641
+          },
+          {
+            "step": 11,
+            "steps": 12,
+            "wall_s": 14.507,
+            "gpu_s": 14.272,
+            "read_s": 2.632
+          },
+          {
+            "step": 12,
+            "steps": 12,
+            "wall_s": 14.506,
+            "gpu_s": 14.272,
+            "read_s": 2.629
+          }
+        ]
+      },
+      {
+        "wall_s": 168.25,
+        "rss_bytes": 1932754944,
+        "peak_bytes": 2560117016,
+        "label": "8sg128",
+        "steps": [
+          {
+            "step": 1,
+            "steps": 12,
+            "wall_s": 13.451,
+            "gpu_s": 13.152,
+            "read_s": 3.668
+          },
+          {
+            "step": 2,
+            "steps": 12,
+            "wall_s": 13.382,
+            "gpu_s": 13.143,
+            "read_s": 2.313
+          },
+          {
+            "step": 3,
+            "steps": 12,
+            "wall_s": 13.353,
+            "gpu_s": 13.143,
+            "read_s": 2.613
+          },
+          {
+            "step": 4,
+            "steps": 12,
+            "wall_s": 13.384,
+            "gpu_s": 13.142,
+            "read_s": 2.675
+          },
+          {
+            "step": 5,
+            "steps": 12,
+            "wall_s": 13.377,
+            "gpu_s": 13.142,
+            "read_s": 2.593
+          },
+          {
+            "step": 6,
+            "steps": 12,
+            "wall_s": 13.386,
+            "gpu_s": 13.146,
+            "read_s": 2.686
+          },
+          {
+            "step": 7,
+            "steps": 12,
+            "wall_s": 13.386,
+            "gpu_s": 13.145,
+            "read_s": 2.697
+          },
+          {
+            "step": 8,
+            "steps": 12,
+            "wall_s": 13.39,
+            "gpu_s": 13.151,
+            "read_s": 2.694
+          },
+          {
+            "step": 9,
+            "steps": 12,
+            "wall_s": 13.39,
+            "gpu_s": 13.151,
+            "read_s": 2.687
+          },
+          {
+            "step": 10,
+            "steps": 12,
+            "wall_s": 13.391,
+            "gpu_s": 13.15,
+            "read_s": 2.687
+          },
+          {
+            "step": 11,
+            "steps": 12,
+            "wall_s": 13.384,
+            "gpu_s": 13.148,
+            "read_s": 2.68
+          },
+          {
+            "step": 12,
+            "steps": 12,
+            "wall_s": 13.391,
+            "gpu_s": 13.151,
+            "read_s": 2.686
+          }
+        ]
+      }
+    ]
+  },
+  "residency": {
+    "revision": "dec1f73",
+    "width": 512,
+    "height": 512,
+    "steps": 4,
+    "seed": 42,
+    "exact_rgb": true,
+    "ssim": 1.0,
+    "runs": [
+      {
+        "wall_s": 23.16,
+        "rss_bytes": 1807106048,
+        "peak_bytes": 1927645320,
+        "resident_layers": 0,
+        "steps": [
+          {
+            "step": 1,
+            "steps": 4,
+            "wall_s": 4.733,
+            "gpu_s": 3.129,
+            "read_s": 3.522
+          },
+          {
+            "step": 2,
+            "steps": 4,
+            "wall_s": 3.268,
+            "gpu_s": 3.122,
+            "read_s": 2.569
+          },
+          {
+            "step": 3,
+            "steps": 4,
+            "wall_s": 3.275,
+            "gpu_s": 3.122,
+            "read_s": 2.611
+          },
+          {
+            "step": 4,
+            "steps": 4,
+            "wall_s": 3.272,
+            "gpu_s": 3.123,
+            "read_s": 2.604
+          }
+        ]
+      },
+      {
+        "wall_s": 18.8,
+        "rss_bytes": 5885018112,
+        "peak_bytes": 6007477288,
+        "resident_layers": 8,
+        "steps": [
+          {
+            "step": 1,
+            "steps": 4,
+            "wall_s": 4.357,
+            "gpu_s": 3.13,
+            "read_s": 3.56
+          },
+          {
+            "step": 2,
+            "steps": 4,
+            "wall_s": 3.203,
+            "gpu_s": 3.117,
+            "read_s": 2.017
+          },
+          {
+            "step": 3,
+            "steps": 4,
+            "wall_s": 3.204,
+            "gpu_s": 3.118,
+            "read_s": 2.04
+          },
+          {
+            "step": 4,
+            "steps": 4,
+            "wall_s": 3.202,
+            "gpu_s": 3.118,
+            "read_s": 2.017
+          }
+        ]
+      },
+      {
+        "wall_s": 18.32,
+        "rss_bytes": 1809907712,
+        "peak_bytes": 1930365064,
+        "resident_layers": 0,
+        "steps": [
+          {
+            "step": 1,
+            "steps": 4,
+            "wall_s": 3.68,
+            "gpu_s": 3.131,
+            "read_s": 3.541
+          },
+          {
+            "step": 2,
+            "steps": 4,
+            "wall_s": 3.264,
+            "gpu_s": 3.122,
+            "read_s": 2.625
+          },
+          {
+            "step": 3,
+            "steps": 4,
+            "wall_s": 3.268,
+            "gpu_s": 3.126,
+            "read_s": 2.591
+          },
+          {
+            "step": 4,
+            "steps": 4,
+            "wall_s": 3.268,
+            "gpu_s": 3.122,
+            "read_s": 2.598
+          }
+        ]
+      }
+    ]
+  },
+  "notes": "Sequential full generation, first run cold-cache; no claim of controlled end-to-end latency speedup. Resident A/B/A does not justify 3.8 GiB extra footprint; streaming remains default."
+}

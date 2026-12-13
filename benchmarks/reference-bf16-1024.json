@@ -1,0 +1,10 @@
+{
+  "checkpoint_revision": "3293483fef40536b15b2edbb9696ecb870432493",
+  "width": 1024,
+  "height": 1024,
+  "steps": 12,
+  "seed": 42,
+  "prompt": "A beautiful adult anime woman with long silver-blue hair, intricate blue and white fantasy costume, delicate expressive face, luminous moonlit garden, exquisite hand-painted anime illustration, elegant composition",
+  "reference_rgb_sha256": "940ba7750391828ef17c22d7df2ea1d73d9052724888db58b4a8047ac9689c76",
+  "reference_scope": "Original BF16 checkpoint, native Rust/Metal control, M1 Max, MLX 0.32.2"
+}
