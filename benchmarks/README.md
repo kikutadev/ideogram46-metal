@@ -61,6 +61,21 @@ optimized MLX/Swift-Metal reference. [Raw result](rust-native-1024-12-cutover.js
 This is a different checkpoint and must not be used as a BF16 quality
 reference.
 
+### Historical matched Q8 memory comparison
+
+| Implementation | Wall time | Peak physical footprint |
+|---|---:|---:|
+| mflux (MLX) | 191.26 s | 20.63 GiB |
+| Ideogram46 Metal (Rust) | 176.89 s | 1.80 GiB |
+
+Both runs used the pinned Q8 checkpoint, M1 Max, 1024 × 1024, 12 steps,
+the canonical prompt and seed 42. The native result is 91.3% lower in
+measured process footprint. [mflux baseline](mflux-q8-baseline.json)
+and [Rust run](rust-native-1024-12-cutover.json) are historical single
+measurements, not a controlled latency experiment or a BF16-vs-Q8
+quality comparison. The native Q8 RGB regression is against the
+historical optimized reference, not exact parity with mflux itself.
+
 If you already have that checkpoint, reproduce its RGB regression:
 
 ```sh

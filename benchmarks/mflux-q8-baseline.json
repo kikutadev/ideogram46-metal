@@ -1,0 +1,16 @@
+{
+  "hardware": "Apple M1 Max, 32 GiB",
+  "width": 1024,
+  "height": 1024,
+  "steps": 12,
+  "seed": 42,
+  "checkpoint": "mlx-community/Ideogram-4.6-dev-8bit",
+  "revision": "0c3fda15552f1982fbce85be07587392c4f08814",
+  "mflux": {
+    "name": "mflux (MLX)",
+    "wall_s": 191.26,
+    "peak_physical_bytes": 22155502352
+  },
+  "source_revision": "688b451",
+  "notes": "Historical matched Q8 generation, single sequential measurements; mflux peak process physical footprint. No claim of BF16 baseline or exact RGB parity against mflux."
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="385" viewBox="0 0 760 385" role="img">
+  <title>Low-memory image generation on M1 Max. Official BF16: 2.39 GiB peak physical footprint. Separate historical Q8 comparison: 20.63 GiB mflux and 1.80 GiB native Rust.</title>
+  <rect width="760" height="385" rx="12" fill="#ffffff"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="12" y="8" width="736" height="148" rx="12" fill="#e9f5f4"/>
+    <text x="36" y="38" font-size="15" font-weight="700" fill="#007d83" letter-spacing="1.2">ORIGINAL BF16 · RELEASE REGRESSION</text>
+    <text x="36" y="111" font-size="68" font-weight="700" fill="#18243b" letter-spacing="-3">2.39<tspan font-size="32" letter-spacing="-1"> GiB</tspan></text>
+    <path d="M347 51V131" stroke="#dce4ee"/>
+    <text x="372" y="75" font-size="20" font-weight="700" fill="#18243b">Peak process footprint</text>
+    <text x="372" y="101" font-size="16" fill="#53647b">Original weights · no added quantization</text>
+    <text x="372" y="125" font-size="15" fill="#53647b">1024 × 1024 · 12 steps · M1 Max</text>
+    <text x="24" y="190" font-size="19" font-weight="700" fill="#18243b">91% lower peak footprint</text>
+    <text x="24" y="215" font-size="15" fill="#53647b">Historical Q8 · same checkpoint, prompt, seed and resolution</text>
+    <path d="M190.0 230V332" stroke="#dce4ee"/><text x="190.0" y="351" text-anchor="middle" font-size="12" fill="#53647b">0</text>
+    <path d="M300.0 230V332" stroke="#dce4ee"/><text x="300.0" y="351" text-anchor="middle" font-size="12" fill="#53647b">5</text>
+    <path d="M410.0 230V332" stroke="#dce4ee"/><text x="410.0" y="351" text-anchor="middle" font-size="12" fill="#53647b">10</text>
+    <path d="M520.0 230V332" stroke="#dce4ee"/><text x="520.0" y="351" text-anchor="middle" font-size="12" fill="#53647b">15</text>
+    <path d="M630.0 230V332" stroke="#dce4ee"/><text x="630.0" y="351" text-anchor="middle" font-size="12" fill="#53647b">20</text>
+    <text x="176" y="264" text-anchor="end" font-size="16" font-weight="400" fill="#18243b">mflux / MLX</text>
+    <rect x="190.0" y="243" width="453.95" height="30" rx="4" fill="#8292ab"/><text x="653.95" y="264" font-size="16" font-weight="700" fill="#18243b">20.63</text>
+    <text x="176" y="312" text-anchor="end" font-size="16" font-weight="700" fill="#18243b">Ideogram46 Metal</text>
+    <rect x="190.0" y="291" width="39.51" height="30" rx="4" fill="#007d83"/><text x="239.51" y="312" font-size="16" font-weight="700" fill="#18243b">1.80</text>
+    <text x="710" y="351" text-anchor="end" font-size="12" fill="#53647b">GiB</text>
+    <text x="24" y="376" font-size="12" fill="#53647b">macOS peak process physical footprint · historical single runs · not total system RAM</text>
+  </g>
+</svg>

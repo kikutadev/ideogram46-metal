@@ -3,22 +3,23 @@
 
 <p align="center"><img alt="Apple Silicon" src="https://img.shields.io/badge/Apple%20Silicon-18243b?style=flat-square&amp;logo=apple&amp;logoColor=white"> <img alt="Rust" src="https://img.shields.io/badge/Rust-171b22?style=flat-square&amp;logo=rust"> <img alt="Metal and MLX" src="https://img.shields.io/badge/Metal%20%2B%20MLX-007d83?style=flat-square"> <img alt="Apache-2.0 code" src="https://img.shields.io/badge/Code-Apache--2.0-5865c4?style=flat-square"></p>
 
-<p align="center"><b>Original BF16 image generation with a small memory footprint.</b></p>
+<p align="center"><b>Original BF16 image generation. Just 2.39 GiB peak process footprint.</b></p>
 <p align="center"><a href="#quick-start">Quick start</a> · <a href="#performance">Performance</a> · <a href="benchmarks/README.md">Reproduce</a> · <a href="README.ja.md">日本語</a></p>
 
 ---
 
 An independent Rust inference engine for [Ideogram 4.6 Dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) on Apple Silicon. It streams original BF16 weights instead of keeping the entire model resident. No additional quantization, Python or Swift runtime.
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/memory-dark.svg"><img src="assets/memory-light.svg" width="760" alt="Original BF16: 2.39 GiB peak process physical footprint. Separate Q8 benchmark: mflux 20.63 GiB, Ideogram46 Metal 1.80 GiB, 91% lower."></picture></p>
+
 ## Performance
 
-<table><tr><td align="center"><b>2.38 GiB</b><br>Peak physical footprint</td><td align="center"><b>168.25 s</b><br>1024² · 12 steps</td><td align="center"><b>100%</b><br>RGB parity vs. native control</td></tr></table>
+| Checkpoint | Generation | Peak physical footprint | RGB parity |
+|---|---:|---:|---:|
+| Original BF16 (release) | 188.63 s | 2.39 GiB | 100% |
+| Original BF16 (earlier run) | 168.25 s | 2.38 GiB | 100% |
 
-Apple M1 Max (32 GiB), original BF16, seed 42.
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bf16-benchmark-dark.svg"><img src="assets/bf16-benchmark-light.svg" width="760" alt="BF16 wall time 189.98 to 168.25 seconds; DiT GPU time 171.23 to 157.76 seconds."></picture></p>
-
-Same native engine, weights, prompt and seed; sequential runs include disk cache effects. Peak physical footprint is a macOS process metric, not total system memory. [Raw measurements](benchmarks/rust-bf16-full-and-residency.json) · [Reproduction](benchmarks/README.md).
+M1 Max (32 GiB) · 1024² · 12 steps · seed 42. RGB parity is against the native control using the same BF16 weights. [Measurement conditions, Q8 comparison and reproduction](benchmarks/README.md).
 
 ## Quick start
 

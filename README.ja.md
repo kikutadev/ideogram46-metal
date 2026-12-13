@@ -3,22 +3,23 @@
 
 <p align="center"><img alt="Apple Silicon" src="https://img.shields.io/badge/Apple%20Silicon-18243b?style=flat-square&amp;logo=apple&amp;logoColor=white"> <img alt="Rust" src="https://img.shields.io/badge/Rust-171b22?style=flat-square&amp;logo=rust"> <img alt="Metal and MLX" src="https://img.shields.io/badge/Metal%20%2B%20MLX-007d83?style=flat-square"> <img alt="Apache-2.0 code" src="https://img.shields.io/badge/Code-Apache--2.0-5865c4?style=flat-square"></p>
 
-<p align="center"><b>公式BF16重みを使う、Apple Silicon向け低メモリ画像生成エンジン</b></p>
+<p align="center"><b>公式BF16の画像生成を、ピーク物理フットプリント2.39 GiBで。</b></p>
 <p align="center"><a href="#使い方">使い方</a> · <a href="#実測">実測</a> · <a href="benchmarks/README.md">再現手順</a> · <a href="README.md">English</a></p>
 
 ---
 
 [Ideogram 4.6 Dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev) の独立したRust推論実装です。公式BF16重みを必要な層ごとに読み込むため、モデル全体を常駐させる必要がありません。追加量子化・Python・Swiftの実行環境は不要です。
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/memory-dark.svg"><img src="assets/memory-light.svg" width="760" alt="Original BF16: 2.39 GiB peak process physical footprint. Separate Q8 benchmark: mflux 20.63 GiB, Ideogram46 Metal 1.80 GiB, 91% lower."></picture></p>
+
 ## 実測
 
-| 生成条件 | 生成時間 | ピーク物理フットプリント | Rust対照版とのRGB一致率 |
+| 重み | 生成時間 | ピーク物理フットプリント | RGB一致率 |
 |---|---:|---:|---:|
-| M1 Max (32 GiB)、1024²、12ステップ、seed 42 | 168.25秒 | 2.38 GiB | 100% |
+| 公式BF16（公開版） | 188.63秒 | 2.39 GiB | 100% |
+| 公式BF16（先行計測） | 168.25秒 | 2.38 GiB | 100% |
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bf16-benchmark-dark.svg"><img src="assets/bf16-benchmark-light.svg" width="760" alt="BF16 wall time 189.98 to 168.25 seconds; DiT GPU time 171.23 to 157.76 seconds."></picture></p>
-
-同一の公式重み・プロンプト・seedによるRust実装同士の比較です。逐次測定のため全体時間にはキャッシュの影響が含まれます。物理フットプリントはmacOSのプロセス指標です。[実測データ](benchmarks/rust-bf16-full-and-residency.json)・[再現手順](benchmarks/README.md)。
+M1 Max (32 GiB)・1024²・12ステップ・seed 42。RGB一致率は同じBF16重みのRust対照版との比較です。[測定条件・8bit比較・再現手順](benchmarks/README.md)。
 
 ## 使い方
 
