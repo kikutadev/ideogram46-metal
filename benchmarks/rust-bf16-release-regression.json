@@ -1,0 +1,90 @@
+{
+  "checkpoint_revision": "3293483fef40536b15b2edbb9696ecb870432493",
+  "runtime_source": "89e7071",
+  "device": "M1 Max (32 GiB)",
+  "width": 1024,
+  "height": 1024,
+  "steps": 12,
+  "seed": 42,
+  "wall_s": 188.63,
+  "peak_footprint_bytes": 2564901216,
+  "rss_bytes": 1918271488,
+  "dit_gpu_s": 167.559,
+  "rgb_sha256": "940ba7750391828ef17c22d7df2ea1d73d9052724888db58b4a8047ac9689c76",
+  "exact_rgb": true,
+  "step_timings": [
+    {
+      "step": 1,
+      "wall_s": 15.049,
+      "gpu_s": 13.282,
+      "read_s": 4.917
+    },
+    {
+      "step": 2,
+      "wall_s": 14.319,
+      "gpu_s": 13.998,
+      "read_s": 3.122
+    },
+    {
+      "step": 3,
+      "wall_s": 15.578,
+      "gpu_s": 14.875,
+      "read_s": 3.903
+    },
+    {
+      "step": 4,
+      "wall_s": 14.17,
+      "gpu_s": 13.925,
+      "read_s": 3.376
+    },
+    {
+      "step": 5,
+      "wall_s": 13.458,
+      "gpu_s": 13.214,
+      "read_s": 2.343
+    },
+    {
+      "step": 6,
+      "wall_s": 14.815,
+      "gpu_s": 14.549,
+      "read_s": 4.17
+    },
+    {
+      "step": 7,
+      "wall_s": 14.868,
+      "gpu_s": 14.555,
+      "read_s": 4.133
+    },
+    {
+      "step": 8,
+      "wall_s": 14.79,
+      "gpu_s": 13.567,
+      "read_s": 3.2
+    },
+    {
+      "step": 9,
+      "wall_s": 15.323,
+      "gpu_s": 14.308,
+      "read_s": 4.035
+    },
+    {
+      "step": 10,
+      "wall_s": 14.204,
+      "gpu_s": 13.765,
+      "read_s": 3.865
+    },
+    {
+      "step": 11,
+      "wall_s": 14.021,
+      "gpu_s": 13.654,
+      "read_s": 4.089
+    },
+    {
+      "step": 12,
+      "wall_s": 14.244,
+      "gpu_s": 13.867,
+      "read_s": 3.845
+    }
+  ],
+  "notes": "Release regression after retiring experimental kernels. Not a controlled latency comparison; host activity and cache conditions differ from the earlier baseline."
+}

@@ -19,6 +19,14 @@ pipeline. [Raw results](rust-bf16-full-and-residency.json).
 [Text and DiT qualification](rust-original-bf16-qualification.json)
 records exact eager/lazy text outputs and four-layer hidden states.
 
+### Release regression
+
+The cleaned runtime passed the complete pinned 1024-square / 12-step RGB
+regression: 188.63 s wall time, 2.389 GiB peak physical footprint, and
+exactly the same decoded RGB SHA-256 as both original BF16 runs. This is
+a separate run with different host/cache conditions, not a controlled
+speed comparison. [Raw record](rust-bf16-release-regression.json).
+
 ### Reproduce
 
 ```sh
