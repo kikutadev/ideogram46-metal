@@ -16,8 +16,7 @@ An independent Rust inference engine for [Ideogram 4.6 Dev](https://huggingface.
 
 | Checkpoint | Generation | Peak physical footprint | RGB parity |
 |---|---:|---:|---:|
-| Original BF16 (release) | 188.63 s | 2.39 GiB | 100% |
-| Original BF16 (earlier run) | 168.25 s | 2.38 GiB | 100% |
+| Original BF16 | 188.63 s | 2.39 GiB | 100% |
 
 M1 Max (32 GiB) · 1024² · 12 steps · seed 42. RGB parity is against the native control using the same BF16 weights. [Measurement conditions, Q8 comparison and reproduction](benchmarks/README.md).
 
