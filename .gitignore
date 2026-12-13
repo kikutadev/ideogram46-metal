@@ -3,3 +3,12 @@
 /output/
 /benchmarks/.work/
 .DS_Store
+
+# Local credentials, downloaded weights and generated outputs
+.env
+.env.*
+*.safetensors
+*.gguf
+*.part
+/*.png
+/*.bin

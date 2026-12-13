@@ -28,6 +28,8 @@ Accept the terms on the [official model page](https://huggingface.co/ideogram-ai
 
 ```sh
 # If needed: brew install cmake jq
+git clone https://github.com/kikutadev/ideogram46-metal.git
+cd ideogram46-metal
 bash scripts/fetch-bf16.sh
 cargo build --release --locked
 target/release/ideogram46 generate models/bf16 \

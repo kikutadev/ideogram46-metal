@@ -28,6 +28,8 @@ Apple Silicon、Metal 3.1・BF16対応macOS、Rust、Xcode開発ツール、CMak
 
 ```sh
 # If needed: brew install cmake jq
+git clone https://github.com/kikutadev/ideogram46-metal.git
+cd ideogram46-metal
 bash scripts/fetch-bf16.sh
 cargo build --release --locked
 target/release/ideogram46 generate models/bf16 \
